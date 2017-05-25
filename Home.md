@@ -1,6 +1,9 @@
-The Tuplex language project is currently best described in its blog:
+The Tuplex language home page:
+[Tuplex Programming Language](https://tuplexlanguage.github.io/tuplex/)
 
-[Tuplex Programming Language](txlang.blogspot.com)
+The Tuplex language project blog:
+
+[Tuplex Programming Language Blog](txlang.blogspot.com)
 
 A how-to for getting, building and running the Tuplex compiler is found here:
 
